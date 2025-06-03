@@ -1,0 +1,1 @@
+![chemin_absolue](https://www.macbookcity.fr/wp-content/uploads/2018/10/Afficher-le-chemin-dacces-dun-fichier-sur-Mac-en-bas-du-finder-uniquement.jpg)
